@@ -47,7 +47,7 @@ cuda-pathfinder==1.8.3
     # via cuda-bindings
 cuda-toolkit==13.0.3.0
     # via torch
-fastapi==0.142.2
+fastapi==0.165.0
     # via ember-advise
 filelock==4.0.9
     # via
@@ -70,11 +70,11 @@ httpcore2==2.13.1
     # via httpx2
 httptools==0.8.0
     # via uvicorn
-httpx==0.28.1
+httpx==0.29.0
     # via
     #   ember-advise
     #   huggingface-hub
-httpx2==2.13.1
+httpx2==2.17.0
     # via mcp
     # via httpx2
 huggingface-hub==1.33.0
@@ -177,13 +177,13 @@ psutil==7.2.2
     # via accelerate
 pycparser==3.0
     # via cffi
-pydantic==2.13.5
+pydantic==2.14.4
     # via
     #   ember-advise
     #   fastapi
     #   mcp
     #   mcp-types
-pydantic-core==2.46.5
+pydantic-core==2.50.5
     # via pydantic
 pygments==2.21.0
     # via rich
@@ -281,7 +281,7 @@ typing-inspection==0.4.4
     #   pydantic
 urllib3==2.8.0
     # via botocore
-uvicorn==0.54.0
+uvicorn==0.55.0
     # via
     #   ember-advise
     #   mcp
